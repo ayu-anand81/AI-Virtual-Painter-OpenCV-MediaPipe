@@ -42,7 +42,6 @@ AI-Virtual-Painter/
 ├── hand_tracking_module.py  # Hand detection module
 ├── requirements.txt
 ├── README.md
-└── demo.mp4                 # Project demonstration (optional)
 ```
 
 ---
@@ -85,6 +84,7 @@ python ai_virtual_painter.py
 The repository includes a demonstration video showing the virtual painter in action.
 
 During testing with two children, I observed that the younger child's hand was occasionally more difficult to detect. Since MediaPipe relies on visible hand landmarks, smaller hands occupying fewer pixels in the camera frame can make detection less consistent. This project reflects real-world testing and highlights both the capabilities and practical limitations of current hand-tracking models.
+https://www.linkedin.com/posts/ayushi-sahu-292130320_artificialintelligence-computervision-opencv-ugcPost-7483754090355867648-13I3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFEtQI4BmH52zyD6plsedCXy-ok-SkgwXpM
 
 ---
 
