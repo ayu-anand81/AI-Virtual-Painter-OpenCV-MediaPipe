@@ -7,7 +7,7 @@ An AI-powered virtual drawing application that lets users create digital artwork
 
 The AI Virtual Painter uses MediaPipe's hand landmark detection to track the user's hand in real time. Different finger gestures are interpreted as drawing or selection commands, allowing users to switch colors, erase drawings, and paint on a virtual canvas without any physical input device.
 
-This project was built to explore practical applications of **Computer Vision** and **Human-Computer Interaction (HCI)** while gaining hands-on experience with real-time image processing.
+This project was built to explore practical applications of **/Computer Vision /** and **Human-Computer Interaction (HCI)** while gaining hands-on experience with real-time image processing.
 
 ---
 
