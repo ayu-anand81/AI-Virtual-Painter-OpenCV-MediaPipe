@@ -121,4 +121,4 @@ Contributions, suggestions, and feedback are always welcome. Feel free to fork t
 
 If you found this project interesting or helpful, consider giving the repository a ⭐. It motivates me to continue building and sharing more AI and Computer Vision projects.
 
-Thank you for visiting!
+Thank you for visiting! AND looking my work.
