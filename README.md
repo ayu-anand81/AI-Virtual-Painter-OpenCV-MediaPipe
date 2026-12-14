@@ -2,9 +2,8 @@
 
 An AI-powered virtual drawing application that lets users create digital artwork using only **hand gestures** captured through a webcam. Built with **Python, OpenCV, and MediaPipe**, this project demonstrates real-time hand tracking, gesture recognition, and computer vision techniques to create a touch-free drawing experience.
 
----
 
-## 📌 Overview
+##  Overview
 
 The AI Virtual Painter uses MediaPipe's hand landmark detection to track the user's hand in real time. Different finger gestures are interpreted as drawing or selection commands, allowing users to switch colors, erase drawings, and paint on a virtual canvas without any physical input device.
 
